@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Navigator"
+  short_description: "把模糊任务路由到最合适的本地 Codex Skill"
+  default_prompt: "Use $skill-navigator to decide which local skill fits this task and give me the next copy-ready prompt."
+
+policy:
+  allow_implicit_invocation: true
